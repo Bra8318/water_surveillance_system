@@ -1,0 +1,15 @@
+JSON API
+Axios is used for fetching the data through the API.
+We can fetch the data Using axios.get(url)
+for sending the data Use axios.push(url,data)
+for update the data Use axios.put(url,data)
+for delete the data Use axios.delete(url)
+Used for backend like node.js/express or php
+
+Connecting react to ML models.
+
+React-leaflet and leaflet used for maps
+Used for mapping the hotspots of the area.
+
+Recharts used for visualize the data from the ML models.
+
